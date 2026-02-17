@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Suite-----Report Configuration started---]]>
+    </line>
+    <line>
+      <![CDATA[@BeforeSuite]]>
+    </line>
+    <line>
+      <![CDATA[@BeforeClass]]>
+    </line>
+    <line>
+      <![CDATA[@BeforeMethod]]>
+    </line>
+    <line>
+      <![CDATA[@AfterMethod]]>
+    </line>
+    <line>
+      <![CDATA[@AfterClass]]>
+    </line>
+    <line>
+      <![CDATA[@BeforeClass]]>
+    </line>
+    <line>
+      <![CDATA[@BeforeMethod]]>
+    </line>
+    <line>
+      <![CDATA[@AfterMethod]]>
+    </line>
+    <line>
+      <![CDATA[@AfterClass]]>
+    </line>
+    <line>
+      <![CDATA[@BeforeClass]]>
+    </line>
+    <line>
+      <![CDATA[@BeforeMethod]]>
+    </line>
+    <line>
+      <![CDATA[@AfterMethod]]>
+    </line>
+    <line>
+      <![CDATA[@AfterClass]]>
+    </line>
+    <line>
+      <![CDATA[@AfterSuite]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-02-17T12:13:15 IST" name="Suite" finished-at="2026-02-17T12:13:52 IST" duration-ms="37745">
+    <groups>
+    </groups>
+    <test started-at="2026-02-17T12:13:15 IST" name="Test" finished-at="2026-02-17T12:13:52 IST" duration-ms="37745">
+      <class name="practicesmoke.SmokeTest3">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:practicesmoke.SmokeTest3@3571b748]" started-at="2026-02-17T12:13:37 IST" name="configBC" finished-at="2026-02-17T12:13:38 IST" duration-ms="1002" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[@BeforeClass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:practicesmoke.SmokeTest3@3571b748]" started-at="2026-02-17T12:13:38 IST" name="configBM" finished-at="2026-02-17T12:13:45 IST" duration-ms="7623" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[@BeforeMethod]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="createSupplier()[pri:0, instance:practicesmoke.SmokeTest3@3571b748]" started-at="2026-02-17T12:13:45 IST" name="createSupplier" finished-at="2026-02-17T12:13:52 IST" duration-ms="6227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createSupplier -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:practicesmoke.SmokeTest3@3571b748]" started-at="2026-02-17T12:13:52 IST" name="configAM" finished-at="2026-02-17T12:13:52 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[@AfterMethod]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:practicesmoke.SmokeTest3@3571b748]" started-at="2026-02-17T12:13:52 IST" name="configAC" finished-at="2026-02-17T12:13:52 IST" duration-ms="908" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[@AfterClass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- practicesmoke.SmokeTest3 -->
+      <class name="practicesmoke.SmokeTest1">
+        <test-method is-config="true" signature="configBS()[pri:0, instance:practicesmoke.SmokeTest1@7c1e2a9e]" started-at="2026-02-17T12:13:15 IST" name="configBS" finished-at="2026-02-17T12:13:15 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[@BeforeSuite]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configBS -->
+        <test-method is-config="true" signature="configBC()[pri:0, instance:practicesmoke.SmokeTest1@7c1e2a9e]" started-at="2026-02-17T12:13:15 IST" name="configBC" finished-at="2026-02-17T12:13:16 IST" duration-ms="1311" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[@BeforeClass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:practicesmoke.SmokeTest1@7c1e2a9e]" started-at="2026-02-17T12:13:16 IST" name="configBM" finished-at="2026-02-17T12:13:21 IST" duration-ms="5361" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[@BeforeMethod]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="inventorybuttonEnable()[pri:0, instance:practicesmoke.SmokeTest1@7c1e2a9e]" started-at="2026-02-17T12:13:21 IST" name="inventorybuttonEnable" finished-at="2026-02-17T12:13:25 IST" duration-ms="3290" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- inventorybuttonEnable -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:practicesmoke.SmokeTest1@7c1e2a9e]" started-at="2026-02-17T12:13:25 IST" name="configAM" finished-at="2026-02-17T12:13:25 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[@AfterMethod]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:practicesmoke.SmokeTest1@7c1e2a9e]" started-at="2026-02-17T12:13:25 IST" name="configAC" finished-at="2026-02-17T12:13:25 IST" duration-ms="189" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[@AfterClass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+        <test-method is-config="true" signature="configAS()[pri:0, instance:practicesmoke.SmokeTest1@7c1e2a9e]" started-at="2026-02-17T12:13:52 IST" name="configAS" finished-at="2026-02-17T12:13:52 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[@AfterSuite]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAS -->
+      </class> <!-- practicesmoke.SmokeTest1 -->
+      <class name="practicesmoke.SmokeTest2">
+        <test-method is-config="true" signature="configBC()[pri:0, instance:practicesmoke.SmokeTest2@fd07cbb]" started-at="2026-02-17T12:13:25 IST" name="configBC" finished-at="2026-02-17T12:13:26 IST" duration-ms="1090" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[@BeforeClass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:practicesmoke.SmokeTest2@fd07cbb]" started-at="2026-02-17T12:13:26 IST" name="configBM" finished-at="2026-02-17T12:13:31 IST" duration-ms="5329" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[@BeforeMethod]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="searchProduct()[pri:0, instance:practicesmoke.SmokeTest2@fd07cbb]" started-at="2026-02-17T12:13:31 IST" name="searchProduct" finished-at="2026-02-17T12:13:36 IST" duration-ms="5155" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchProduct -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:practicesmoke.SmokeTest2@fd07cbb]" started-at="2026-02-17T12:13:36 IST" name="configAM" finished-at="2026-02-17T12:13:36 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[@AfterMethod]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:practicesmoke.SmokeTest2@fd07cbb]" started-at="2026-02-17T12:13:36 IST" name="configAC" finished-at="2026-02-17T12:13:37 IST" duration-ms="185" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[@AfterClass]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+      </class> <!-- practicesmoke.SmokeTest2 -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
